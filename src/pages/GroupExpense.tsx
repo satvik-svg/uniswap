@@ -377,7 +377,7 @@ const GroupExpense: React.FC = () => {
             await fetchExpenses()
             // Recalculate settlement after payment
             if (expenses.length > 0) {
-              const settlement = await calculateGroupSettlement(groupId!)
+              const settlement = calculateGroupSettlement(expenses)
               setSettlementData(settlement)
             }
           }, 1000)
